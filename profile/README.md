@@ -3,9 +3,15 @@
   <img src="https://raw.githubusercontent.com/koloq-lang/.github/main/profile/koloq_logo_horizontal_light.svg#gh-light-mode-only" alt="koloq" height="72">
 </p>
 
-**Koloq** is a statically typed programming language built around actors, with its own
-compiler, virtual machine, standard library and tools. Koloq Actor Mesh, in the works, will run
-the same actors across the nodes of a cluster.
+**Koloq** is a simple, object-oriented, general-purpose language that runs anywhere, with
+concurrency built in: actors, from one core today to many machines tomorrow with Koloq Actor
+Mesh. It comes with its own compiler, virtual machine, standard library and tools.
+
+**Come build the ecosystem.** Web frameworks, machine learning, mathematics, bridges to native
+libraries, game kits: the libraries we would love are listed on
+[koloq.org/ecosystem](https://koloq.org/ecosystem), and
+[koloq.org/contribute](https://koloq.org/contribute) takes you from an idea to a library in the
+official index.
 
 Pronounced *ko-lok* (/ko.lɔk/).
 
